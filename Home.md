@@ -6,5 +6,5 @@ Welcome to the test wiki!
 [[dragon–gate]]
 [[dragon–gate-gate‐gate]]
 
-a. test
-b. also test
+A. test
+B. also test
